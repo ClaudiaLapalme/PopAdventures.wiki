@@ -5,6 +5,6 @@ I found the answer [here](https://askubuntu.com/questions/1061414/how-to-disable
 Make sure your apps aren't automatically adjusting your volume, you blind pig.
 
 ## Headphones keep popping
-Open terminal
-copy and paste > `sudo vim /sys/module/snd_hda_intel/parameters/power_save`
-change value from 1 to 0
+1. Open terminal
+2. copy and paste > `sudo vim /sys/module/snd_hda_intel/parameters/power_save`
+3. change value from 1 to 0
