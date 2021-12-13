@@ -6,5 +6,5 @@ Make sure your apps aren't automatically adjusting your volume, you blind pig.
 
 ## Headphones keep popping
 1. Open terminal
-2. copy and paste > `sudo vim /sys/module/snd_hda_intel/parameters/power_save`
+2. `sudo vim /sys/module/snd_hda_intel/parameters/power_save`
 3. change value from 1 to 0
