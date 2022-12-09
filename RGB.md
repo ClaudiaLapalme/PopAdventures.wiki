@@ -16,4 +16,4 @@ WantedBy=default.target
 ```
 3. Reload daemon: `sudo systemctl daemon-reload`
 4. Enable service: `sudo systemctl enable openrgb`
-5. Start service: `sudo systemctl openrgb start`
+5. Start service: `sudo systemctl start openrgb`
