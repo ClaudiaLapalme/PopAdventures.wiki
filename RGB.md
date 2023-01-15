@@ -7,12 +7,11 @@ Description=OpenRGB control
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/openrgb -c FFFFFF -m Static
-ExecStop=/usr/bin/openrgb -c FFFFFF -m Static
-RemainAfterExit=yes
+ExecStart=/usr/bin/openrgb --device 0 -b 100 -c FFFFFF -m Static
+ExecStop=/usr/bin/openrgb --device 0 -b 100 -c FFFFFF -m Static
 
 [Install]
-WantedBy=default.target
+WantedBy=multi-user.target
 ```
 3. Reload daemon: `sudo systemctl daemon-reload`
 4. Enable service: `sudo systemctl enable openrgb`
